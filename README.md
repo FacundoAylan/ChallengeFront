@@ -17,10 +17,11 @@ Este proyecto fue creado como parte de un **desafío de Frontend** de la página
 ```plaintext
 pagePublic/
 ├── ChallengeOne.tsx    # Desafío: rating con estrellas
-├── ChallengeTwo.tsx    # Otro desafío
+├── ChallengeTwo.tsx    # Desafio: lista ordenadas
 ├── ChallengeThree.tsx  # Otro desafío
 └── ...
 src/
+├── components          # Componentes globales
 ├── constants/          # Constantes globales
 ```
 # 📦 Instalación y ejecución del proyecto
