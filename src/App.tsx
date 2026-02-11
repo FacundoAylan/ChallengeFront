@@ -1,13 +1,14 @@
 import './App.css'
-import NavBar from './components/NavBar/NavBar'
-import { ChallengeOne, ChallengeTwo } from './pagePublic'
+import {NavBar} from './components';
+import { ChallengeOne, ChallengeThree, ChallengeTwo } from './pagePublic'
 import { useState } from 'react'
 
 function App() {
     
     const CHALLENGERS = [
-        { name: 'Challenge One', component: <ChallengeOne /> },
-        { name: 'Challenge Two', component: <ChallengeTwo /> }
+        { name: "Challenge One", component: <ChallengeOne /> },
+        { name: "Challenge Two", component: <ChallengeTwo /> },
+        { name: "Challenge three", component: <ChallengeThree />},
     ];
 
     const [selectedChallenge, setSelectedChallenge] = useState(CHALLENGERS[0]);
